@@ -22,5 +22,5 @@ Abra o arquivo em um navegador ou execute em um ambiente que suporte `prompt` e 
 Laura Cardin Mirilli
 
 # GitHub Pages
-
+https://lauramirilli.github.io/vinheria-agnello-checkpoint3/ 
 
